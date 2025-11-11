@@ -1,0 +1,45 @@
+{% extends 'mainapp/base.html' %}
+{% block main %}
+{% load static %}
+
+<!-- heading section start -->
+<div class="row text-feature-two">
+    <div class="col-sm-11 mx-auto ">
+        <div class="row align-items-center py-5">
+            <div class="col-md-5">
+                <div class="wow fadeInRight" style="visibility: visible; animation-name: fadeInRight;">
+                    <div class="title-one">
+                        <div class="text-secondary">INVENTRY MANAGEMENT</div>
+                        <h2 class="display-2 fw-semibold">Softpro Store Keeper</h2>
+                    </div>
+                    <p class="lg-mt-20 lg-mb-30 mb-40 mt-40 text-lg">We collaborate with a number of top tier companies
+                        on
+                        imagining the future of work, have a look.</p><a href="#"
+                        class="btn-nine tran3s d-flex align-items-center"><span class="fw-500 me-2">Learn More</span><i
+                            class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="col-md-7">
+                <div class="big-circle rounded-circle position-relative d-flex align-items-center justify-content-center ms-lg-5 wow fadeInLeft "
+                    style="visibility: visible; animation-name: fadeInLeft;margin: auto !important;" >
+                    <div class="inner-circle rounded-circle d-flex align-items-center justify-content-center">
+                        <img alt="" class="lazy-img " lazy="loaded" src="{% static 'img/spi.png' %}"  height="100"></div>
+                    <div class="brand-icon icon_01 rounded-circle d-flex align-items-center justify-content-center">
+                        <img alt="" class="lazy-img " lazy="loaded" src="{% static 'img/keyboard.webp' %}" height="55"></div>
+                    <div class="brand-icon icon_02 rounded-circle d-flex align-items-center justify-content-center">
+                        <img alt="" class="lazy-img " lazy="loaded" src="{% static 'img/prod-img-7.png' %}" height="88"></div>
+                    <div class="brand-icon icon_03 rounded-circle d-flex align-items-center justify-content-center">
+                        <img alt="" class="lazy-img " lazy="loaded" src="{% static 'img/prod-img-8.png' %}" height="110"></div>
+                    <div class="brand-icon icon_04 rounded-circle d-flex align-items-center justify-content-center">
+                        <img alt="" class="lazy-img " lazy="loaded" src="{% static 'img/prod-img-9.png' %}" height="68"></div>
+                    <div class="brand-icon icon_05 rounded-circle d-flex align-items-center justify-content-center">
+                        <img alt="" class="lazy-img " lazy="loaded" src="{% static 'img/keyboard.webp' %}" height="88"></div>
+                        <!-- <img src="/assets/images/shape/shape_10.svg" class="lazy-img shapes shape_01"> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- heading section end -->
+
+{% endblock %}
